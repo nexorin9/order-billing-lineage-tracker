@@ -1,0 +1,24 @@
+{
+  "name": "order-billing-lineage-tracker",
+  "version": "1.0.0",
+  "description": "医嘱-计费-病案三向数据血缘追溯系统",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "test": "jest",
+    "start": "node dist/index.js",
+    "cli": "node dist/index.js"
+  },
+  "keywords": [
+    "medical",
+    "hospital",
+    "lineage",
+    "data-traceability",
+    "healthcare"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^25.6.0"
+  }
+}

@@ -1,0 +1,13 @@
+node_modules/
+dist/
+build/
+data/
+logs/
+.env
+*.log
+.tmp
+score.json
+coverage/
+.DS_Store
+*.swp
+*.swo
